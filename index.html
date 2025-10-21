@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happeo Custom Widget - Development</title>
+    <link rel="stylesheet" href="_generated_css_vars_dev.css" />
+
+    <style>
+      body {
+        margin: 0;
+        padding: 2rem;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f5f6fa;
+        color: #1a1a1a;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .header h1 {
+        color: #0066cc;
+        margin-bottom: 0.5rem;
+      }
+
+      .demo-section {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        margin-bottom: 2rem;
+      }
+
+      .demo-section h3 {
+        margin: 0 0 1rem 0;
+        color: #374151;
+        border-bottom: 2px solid #e5e7eb;
+        padding-bottom: 0.5rem;
+      }
+
+      .widget-container {
+        min-height: 200px;
+        margin-bottom: 1rem;
+      }
+
+      .controls {
+        background: #f9fafb;
+        padding: 1rem;
+        border-radius: 8px;
+        display: grid;
+        gap: 0.5rem;
+      }
+
+      .controls label {
+        font-weight: 500;
+        color: #374151;
+      }
+
+      .controls input,
+      .controls textarea,
+      .controls button {
+        padding: 0.5rem;
+        border: 1px solid #d1d5db;
+        border-radius: 4px;
+        font-size: 0.9rem;
+      }
+
+      .controls button {
+        background: #0066cc;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: 500;
+      }
+
+      .controls button:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Happeo Custom Widget Template</h1>
+        <p>TypeScript + Vite Development Environment</p>
+      </div>
+
+      <div class="demo-section">
+        <h3>📋 View Mode Demo</h3>
+        <div class="widget-container">
+          <happeo-custom-widget
+            id="widget-view"
+            unique-id="demo-widget-001"
+            mode="view"
+          >
+          </happeo-custom-widget>
+        </div>
+        <div class="controls">
+          <label>Widget Title:</label>
+          <input
+            type="text"
+            id="widget-title"
+            value="My Custom Widget"
+            onchange="updateSettings()"
+          />
+
+          <button onclick="refreshWidget('widget-view')">Refresh Widget</button>
+        </div>
+      </div>
+
+      <div class="demo-section">
+        <h3>✏️ Edit Mode Demo</h3>
+        <p style="color: #6b7280; font-size: 0.9rem; margin-bottom: 1rem">
+          <strong>Note:</strong> In production, settings are managed through
+          Happeo's platform settings interface. Edit mode only provides visual
+          indicators - no custom settings UI is rendered.
+        </p>
+        <div class="widget-container">
+          <happeo-custom-widget
+            id="widget-edit"
+            unique-id="demo-widget-002"
+            mode="edit"
+          >
+          </happeo-custom-widget>
+        </div>
+        <div class="controls">
+          <button onclick="toggleEditMode()">Toggle Edit Mode</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/index.ts"></script>
+    <script>
+      function updateSettings() {
+        const title = document.getElementById("widget-title").value;
+        const widget = document.getElementById("widget-view");
+        if (widget && widget.setSettings) {
+          widget.setSettings({ title: title });
+          console.log(`Updated widget title to: ${title}`);
+        }
+      }
+
+      function refreshWidget(widgetId) {
+        const widget = document.getElementById(widgetId);
+        if (widget && widget.refresh) {
+          widget.refresh();
+          console.log(`Refreshed widget: ${widgetId}`);
+        }
+      }
+
+      function toggleEditMode() {
+        const widget = document.getElementById("widget-edit");
+        const currentMode = widget.getAttribute("mode");
+        const newMode = currentMode === "edit" ? "view" : "edit";
+        widget.setAttribute("mode", newMode);
+        console.log(`Switched to ${newMode} mode`);
+      }
+
+      // Initialize widgets on page load
+      window.addEventListener("DOMContentLoaded", () => {
+        setTimeout(() => {
+          updateSettings();
+          console.log("Development environment initialized");
+        }, 100);
+      });
+    </script>
+  </body>
+</html>

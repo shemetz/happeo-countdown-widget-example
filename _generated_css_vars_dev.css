@@ -1,0 +1,533 @@
+/*
+*** PSA:  this file is not imported or run at all, it's only here for code editor autocomplete purposes! ***
+
+The file is copied from the similarly generated file in @happeouikit/theme:
+https://bitbucket.org/getuniverse/happeouikit/src/master/packages/theme/src/Theme/_generated_css_vars_for_autocompletion.css
+*/
+:root {
+  /* these few custom CSS fields are from the branding admin settings, don't rely on their specific values */
+  /* Generated in useTheme;  controlled in DOMAIN/admin-v2/branding */
+  --default-font-family: "IBM Plex Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "NotoColorEmoji", "Segoe UI Symbol", "Android Emoji",
+    "EmojiSymbols";
+  --custom-primary-color: transparent;
+  --custom-secondary-color: transparent;
+  --custom-primary-color-over: transparent;
+  --custom-secondary-color-over: transparent;
+  /* Foundation ---- Generated in useStyleInjector;  controlled in DOMAIN/admin-v2/branding/pagesV2 */
+  --pages-v2-herotitle-font-family: "IBM Plex Sans", var(--default-font-family);
+  --pages-v2-herotitle-font-size: 48px;
+  --pages-v2-herotitle-font-weight: 700;
+  --pages-v2-herotitle-line-height: 40px;
+  --pages-v2-herotitle-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-herotitle-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-h1-font-family: "Lato", var(--default-font-family);
+  --pages-v2-h1-font-size: 32px;
+  --pages-v2-h1-font-weight: 700;
+  --pages-v2-h1-line-height: 40px;
+  --pages-v2-h1-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-h1-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-h2-font-family: "Lato", var(--default-font-family);
+  --pages-v2-h2-font-size: 26px;
+  --pages-v2-h2-font-weight: 700;
+  --pages-v2-h2-line-height: 30px;
+  --pages-v2-h2-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-h2-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-h3-font-family: "Lato", var(--default-font-family);
+  --pages-v2-h3-font-size: 22px;
+  --pages-v2-h3-font-weight: 700;
+  --pages-v2-h3-line-height: 30px;
+  --pages-v2-h3-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-h3-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-collapsiblesectionheader-font-family: "IBM Plex Sans",
+    var(--default-font-family);
+  --pages-v2-collapsiblesectionheader-font-size: 24px;
+  --pages-v2-collapsiblesectionheader-font-weight: 400;
+  --pages-v2-collapsiblesectionheader-line-height: 30px;
+  --pages-v2-collapsiblesectionheader-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-collapsiblesectionheader-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-widgetheader-font-family: "IBM Plex Sans",
+    var(--default-font-family);
+  --pages-v2-widgetheader-font-size: 20px;
+  --pages-v2-widgetheader-font-weight: 400;
+  --pages-v2-widgetheader-line-height: 30px;
+  --pages-v2-widgetheader-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-widgetheader-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-quote-font-family: "Lato", var(--default-font-family);
+  --pages-v2-quote-font-size: 18px;
+  --pages-v2-quote-font-weight: 400;
+  --pages-v2-quote-line-height: 30px;
+  --pages-v2-quote-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-quote-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-body-font-family: "Lato", var(--default-font-family);
+  --pages-v2-body-font-size: 16px;
+  --pages-v2-body-font-weight: 400;
+  --pages-v2-body-line-height: 25px;
+  --pages-v2-body-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-body-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-bannerbutton-font-weight: 400;
+  --pages-v2-bannerbutton-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-bannerbutton-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-link-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-link-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-navigation-font-family: "IBM Plex Sans", var(--default-font-family);
+  --pages-v2-navigation-font-size: 16px;
+  --pages-v2-navigation-font-weight: 400;
+  --pages-v2-navigation-line-height: 30px;
+  --pages-v2-navigation-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-navigation-darkColor: var(--color-white100, #ffffff);
+  --pages-v2-breadcrumbs-font-family: "IBM Plex Sans",
+    var(--default-font-family);
+  --pages-v2-breadcrumbs-font-size: 14px;
+  --pages-v2-breadcrumbs-font-weight: 400;
+  --pages-v2-breadcrumbs-line-height: 30px;
+  --pages-v2-breadcrumbs-lightColor: var(--color-gray900, #2b313b);
+  --pages-v2-breadcrumbs-darkColor: var(--color-white100, #ffffff);
+  /* Elements ----- Generated in useStyleInjector;  controlled in DOMAIN/admin-v2/branding/pagesV2 */
+  --pages-v2-widget-padding: 16px;
+  --pages-v2-widget-background-color: var(--color-white100, #ffffff);
+  --pages-v2-widget-box-shadow: none;
+  --pages-v2-widget-border-radius: 0;
+  --pages-v2-widget-border-style: none;
+  --pages-v2-widget-border-color: var(--color-white100, #ffffff);
+  --pages-v2-widget-border-width: 0;
+  --pages-v2-section-padding: 16px;
+  --pages-v2-section-background-color: var(--color-white100, #ffffff);
+  --pages-v2-collapsiblesection-padding: 16px;
+  --pages-v2-collapsiblesection-section-background-color: var(
+    --color-white100,
+    #ffffff
+  );
+  --pages-v2-hero-background-color: var(--color-white100, #ffffff);
+  --pages-v2-hero-height: 280px;
+
+  /* Defined in PageGroupStyleProvider, based on the generated variables above 
+     --- Foundation vars
+    */
+  --font-header1-branded: var(--pages-v2-h1-font-weight)
+    var(--pages-v2-h1-font-size) / var(--pages-v2-h1-line-height)
+    var(--pages-v2-h1-font-family);
+  --font-header2-branded: var(--pages-v2-h2-font-weight)
+    var(--pages-v2-h2-font-size) / var(--pages-v2-h2-line-height)
+    var(--pages-v2-h2-font-family);
+  --font-header3-branded: var(--pages-v2-h3-font-weight)
+    var(--pages-v2-h3-font-size) / var(--pages-v2-h3-line-height)
+    var(--pages-v2-h3-font-family);
+  --font-body-branded: var(--pages-v2-body-font-weight)
+    var(--pages-v2-body-font-size) / var(--pages-v2-body-line-height)
+    var(--pages-v2-body-font-family);
+  --font-quote-branded: var(--pages-v2-quote-font-weight)
+    var(--pages-v2-quote-font-size) / var(--pages-v2-quote-line-height)
+    var(--pages-v2-quote-font-family);
+  --font-breadcrumbs-branded: var(--pages-v2-breadcrumbs-font-weight)
+    var(--pages-v2-breadcrumbs-font-size) /
+    var(--pages-v2-breadcrumbs-line-height)
+    var(--pages-v2-breadcrumbs-font-family);
+  --font-collapsible-section-header-branded: var(
+      --pages-v2-collapsiblesectionheader-font-weight
+    )
+    var(--pages-v2-collapsiblesectionheader-font-size) /
+    var(--pages-v2-collapsiblesectionheader-line-height)
+    var(--pages-v2-collapsiblesectionheader-font-family);
+  --font-hero-title-branded: var(--pages-v2-herotitle-font-weight)
+    var(--pages-v2-herotitle-font-size) / var(--pages-v2-herotitle-line-height)
+    var(--pages-v2-herotitle-font-family);
+  --font-widget-header-branded: var(--pages-v2-widgetheader-font-weight)
+    var(--pages-v2-widgetheader-font-size) /
+    var(--pages-v2-widgetheader-line-height)
+    var(--pages-v2-widgetheader-font-family);
+  --font-banner-button-branded: var(
+      --pages-v2-bannerbutton-font-weight,
+      var(--pages-v2-body-font-weight)
+    )
+    var(--pages-v2-body-font-size) / var(--pages-v2-body-line-height)
+    var(--pages-v2-body-font-family);
+  --color-text-breadcrumb: light-dark(
+    var(--pages-v2-breadcrumbs-lightColor),
+    var(--pages-v2-breadcrumbs-darkColor)
+  );
+
+  /* Defined in usePageGroupNavStyle */
+  --navigation-background-color-scheme: dark;
+  --navigation-background-color: #09221f;
+  --navigation-text-color: light-dark(
+    var(--color-gray700),
+    var(--color-white80)
+  );
+  --navigation-text-active-color-on-light: #43008e;
+  --navigation-text-active-color-on-dark: #f9c1ff;
+  --navigation-text-active-color: light-dark(
+    var(--navigation-text-active-color-on-light),
+    var(
+      --navigation-text-active-color-on-dark,
+      var(--navigation-text-active-color-on-light)
+    )
+  );
+  --navigation-menu-active-background-color: light-dark(
+    var(--navigation-text-active-color-on-dark, var(--color-gray900)),
+    var(--navigation-text-active-color-on-light, var(--color-white100))
+  );
+  --navigation-menu-hover-color: var(--navigation-text-active-color);
+  --navigation-menu-active-text-color: var(--navigation-text-active-color);
+  --navigation-sidenav-background-color: #204440;
+  --navigation-primary-alignment: space-evenly;
+  --navigation-primary-column-gap: 4px;
+
+  /* Defined in CollapsibleSection */
+  --section-background-color-scheme: light;
+  --section-accordion-header-color-scheme: light;
+  --section-accordion-content-color-scheme: light;
+  --section-accordion-content-background: #fafafa;
+  --section-accordion-header-background: #797979;
+
+  /* Defined in PageEdit */
+  --page-dynamic-top-panel-height: 88px;
+
+  /* Defined in WidgetWrapper */
+  --fixed-padding-for-all-widgets: 4px;
+
+  /* Defined in PostListWidget */
+  --channel-feed-header-text-color: light-dark(
+    var(--color-gray900),
+    var(--color-white100)
+  );
+  --channel-feed-content-text-color: light-dark(
+    var(--color-gray700),
+    var(--color-white100)
+  );
+
+  /**/
+  --animation-duration-fast-xs: 80ms;
+  --animation-duration-fast-sm: 120ms;
+  --animation-duration-fast-md: 200ms;
+  --animation-duration-fast-lg: 240ms;
+  --animation-duration-fast-xl: 280ms;
+  --animation-duration-normal-xs: 300ms;
+  --animation-duration-normal-sm: 320ms;
+  --animation-duration-normal-md: 400ms;
+  --animation-duration-normal-lg: 440ms;
+  --animation-duration-normal-xl: 480ms;
+  --animation-duration-slow-xxs: 500ms;
+  --animation-duration-slow-xs: 560ms;
+  --animation-duration-slow-sm: 600ms;
+  --animation-duration-slow-md: 640ms;
+  --animation-duration-slow-lg: 800ms;
+  --animation-duration-slow-xl: 900ms;
+  --animation-duration-slow-xxl: 1000ms;
+  --animation-easing-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --animation-easing-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --animation-easing-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --animation-easing-sharp: cubic-bezier(0.4, 0, 0.6, 1);
+  --animation-easing-linear: linear;
+  --blur-sm: 2px;
+  --blur-md: 4px;
+  --blur-lg: 8px;
+  --blur-xl: 16px;
+  --breakpoint-0: 320px;
+  --breakpoint-1: 360px;
+  --breakpoint-2: 521px;
+  --breakpoint-3: 1025px;
+  --breakpoint-4: 1281px;
+  --breakpoint-5: 1441px;
+  --breakpoint-mobile-sm-lower: 320px;
+  --breakpoint-xs: 320px;
+  --breakpoint-mobile-sm-upper: 359px;
+  --breakpoint-mobile-lg-lower: 360px;
+  --breakpoint-sm: 360px;
+  --breakpoint-mobile-lg-upper: 520px;
+  --breakpoint-tablet-lower: 521px;
+  --breakpoint-md: 521px;
+  --breakpoint-tablet-upper: 1024px;
+  --breakpoint-laptop-sm-lower: 1025px;
+  --breakpoint-lg: 1025px;
+  --breakpoint-laptop-sm-upper: 1280px;
+  --breakpoint-laptop-lg-lower: 1281px;
+  --breakpoint-xl: 1281px;
+  --breakpoint-laptop-lg-upper: 1440px;
+  --breakpoint-desktop-lower: 1441px;
+  --breakpoint-xxl: 1441px;
+  --breakpoint-desktop-upper: 1920px;
+  --color-red50: #fff0f0;
+  --color-red100: #ffd6d6;
+  --color-red200: #ff9999;
+  --color-red300: #f97b7b;
+  --color-red400: #eb5656;
+  --color-red500: #da3939;
+  --color-red600: #b62f2f;
+  --color-red700: #8e2f2f;
+  --color-red800: #7b2d2d;
+  --color-red900: #642b2b;
+  --color-pink50: #fee7f3;
+  --color-pink100: #fdc9e6;
+  --color-pink200: #fb9dd1;
+  --color-pink300: #f862b5;
+  --color-pink400: #f62899;
+  --color-pink500: #d7097b;
+  --color-pink600: #a2075c;
+  --color-pink700: #7f0548;
+  --color-pink800: #620438;
+  --color-pink900: #4e032d;
+  --color-orange50: #ffe9d6;
+  --color-orange100: #ffcda4;
+  --color-orange200: #fea55d;
+  --color-orange300: #ff841f;
+  --color-orange400: #e46701;
+  --color-orange500: #c25700;
+  --color-orange600: #a74c01;
+  --color-orange700: #984501;
+  --color-orange800: #7a3701;
+  --color-orange900: #5b2900;
+  --color-violet50: #f5ecfd;
+  --color-violet100: #e4ccfa;
+  --color-violet200: #d4adf5;
+  --color-violet300: #c28ff0;
+  --color-violet400: #b172e9;
+  --color-violet500: #9646dc;
+  --color-violet600: #822cce;
+  --color-violet700: #6d28a9;
+  --color-violet800: #5d248e;
+  --color-violet900: #4d2074;
+  --color-blue50: #e1f1ff;
+  --color-blue100: #c2e2ff;
+  --color-blue200: #8fcbfe;
+  --color-blue300: #57b5f4;
+  --color-blue400: #1691fe;
+  --color-blue500: #0075db;
+  --color-blue600: #0d61ab;
+  --color-blue700: #14538a;
+  --color-blue800: #174b78;
+  --color-blue900: #184062;
+  --color-navy50: #edeffd;
+  --color-navy100: #d6dbfa;
+  --color-navy200: #bdc4f5;
+  --color-navy300: #97a3ec;
+  --color-navy400: #7886e3;
+  --color-navy500: #5264d5;
+  --color-navy600: #3d50cc;
+  --color-navy700: #3242a9;
+  --color-navy800: #2b3783;
+  --color-navy900: #273172;
+  --color-green50: #d6ffeb;
+  --color-green100: #80febf;
+  --color-green200: #19f687;
+  --color-green300: #11d473;
+  --color-green400: #15b263;
+  --color-green500: #16884f;
+  --color-green600: #167445;
+  --color-green700: #15603b;
+  --color-green800: #145233;
+  --color-green900: #12442b;
+  --color-yellow50: #fff1c7;
+  --color-yellow100: #fee18a;
+  --color-yellow200: #fed24d;
+  --color-yellow300: #e8b008;
+  --color-yellow400: #ce9e0d;
+  --color-yellow500: #9f7c14;
+  --color-yellow600: #7e6416;
+  --color-yellow700: #695417;
+  --color-yellow800: #554516;
+  --color-yellow900: #433714;
+  --color-transparent: rgba(0, 0, 0, 0);
+  --color-black4: rgba(0, 0, 0, 0.04);
+  --color-black10: rgba(0, 0, 0, 0.1);
+  --color-black20: rgba(0, 0, 0, 0.2);
+  --color-black30: rgba(0, 0, 0, 0.3);
+  --color-black40: rgba(0, 0, 0, 0.4);
+  --color-black50: rgba(0, 0, 0, 0.5);
+  --color-black60: rgba(0, 0, 0, 0.6);
+  --color-black70: rgba(0, 0, 0, 0.7);
+  --color-black80: rgba(0, 0, 0, 0.8);
+  --color-black90: rgba(0, 0, 0, 0.9);
+  --color-black100: #000000;
+  --color-white4: rgba(255, 255, 255, 0.04);
+  --color-white10: rgba(255, 255, 255, 0.1);
+  --color-white20: rgba(255, 255, 255, 0.2);
+  --color-white30: rgba(255, 255, 255, 0.3);
+  --color-white40: rgba(255, 255, 255, 0.4);
+  --color-white50: rgba(255, 255, 255, 0.5);
+  --color-white60: rgba(255, 255, 255, 0.6);
+  --color-white70: rgba(255, 255, 255, 0.7);
+  --color-white80: rgba(255, 255, 255, 0.8);
+  --color-white90: rgba(255, 255, 255, 0.9);
+  --color-white100: #ffffff;
+  --color-gray50: #fcfcfd;
+  --color-gray100: #f3f5f7;
+  --color-gray200: #eaedf0;
+  --color-gray300: #cad0d8;
+  --color-gray400: #95a0b1;
+  --color-gray500: #68778d;
+  --color-gray600: #596578;
+  --color-gray700: #4a5464;
+  --color-gray800: #38404c;
+  --color-gray900: #2b313b;
+
+  --color-active-primary: #0075db;
+  --color-active-darken10: #0069c5;
+  --color-active-darken20: #005eaf;
+  --color-active-lighten50: #80baed;
+  --color-active-lighten80: #cce3f8;
+  --color-active-lighten90: #e6f1fb;
+  --color-alert-primary: #da3939;
+  --color-alert-darken10: #c43333;
+  --color-alert-darken20: #ae2e2e;
+  --color-alert-lighten50: #ed9c9c;
+  --color-alert-lighten80: #f8d7d7;
+  --color-alert-lighten90: #fbebeb;
+  --color-warning-primary: #c25700;
+  --color-warning-darken10: #af4e00;
+  --color-warning-darken20: #9b4600;
+  --color-warning-lighten50: #e1ab80;
+  --color-warning-lighten80: #f3ddcc;
+  --color-warning-lighten90: #f9eee6;
+  --color-success-primary: #16884f;
+  --color-success-darken10: #147a47;
+  --color-success-darken20: #126d3f;
+  --color-success-lighten50: #8bc4a7;
+  --color-success-lighten80: #d0e7dc;
+  --color-success-lighten90: #e8f3ed;
+  --color-primary-text-on-light: #2b313b;
+  --color-secondary-text-on-light: #4a5464;
+  --color-hint-text-on-light: #68778d;
+  --color-placeholder-text-on-light: #95a0b1;
+  --color-disabled-text-on-light: #cad0d8;
+  --color-primary-text-on-dark: #ffffff;
+  --color-secondary-text-on-dark: rgba(255, 255, 255, 0.8);
+  --color-hint-text-on-dark: rgba(255, 255, 255, 0.5);
+  --color-placeholder-text-on-dark: rgba(255, 255, 255, 0.4);
+  --color-disabled-text-on-dark: rgba(255, 255, 255, 0.3);
+  --color-stroke: #95a0b1;
+  --color-stroke-darken: #596578;
+  --color-stroke-lighten: #cad0d8;
+  --color-divider: #eaedf0;
+  --color-divider-lighten: #f3f5f7;
+  --color-surface: #ffffff;
+  --color-surface-darken: #f3f5f7;
+  --color-surface-over: #f3f5f7;
+  --color-subtle-black: rgba(0, 0, 0, 0.04);
+  --color-subtle-white: rgba(255, 255, 255, 0.04);
+  --color-focus-indicator: #1691fe;
+  --font-size-0: 10px;
+  --font-size-1: 12px;
+  --font-size-2: 14px;
+  --font-size-3: 16px;
+  --font-size-4: 18px;
+  --font-size-5: 20px;
+  --font-size-6: 24px;
+  --font-size-7: 32px;
+  --font-size-8: 48px;
+  --font-size-9: 64px;
+  --font-size-caption-sm: 10px;
+  --font-size-caption-lg: 12px;
+  --font-size-body-sm: 14px;
+  --font-size-body-lg: 16px;
+  --font-size-subtitle-sm: 18px;
+  --font-size-subtitle-lg: 20px;
+  --font-size-title-sm: 24px;
+  --font-size-title-md: 32px;
+  --font-size-title-lg: 48px;
+  --font-size-title-xl: 64px;
+  --font-size-code-sm: 12px;
+  --font-size-code-md: 14px;
+  --font-size-code-lg: 16px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+  --font-caption-sm: 10px/1.6 IBM Plex Sans;
+  --font-caption-lg: 12px/1.333 IBM Plex Sans;
+  --font-body-sm: 14px/1.428 IBM Plex Sans;
+  --font-body-lg: 16px/1.5 IBM Plex Sans;
+  --font-subtitle-sm: 18px/1.444 IBM Plex Sans;
+  --font-subtitle-lg: 20px/1.444 IBM Plex Sans;
+  --font-code-sm: 400 12px/1.333 IBM Plex Mono;
+  --font-code-md: 400 14px/1.428 IBM Plex Mono;
+  --font-code-lg: 400 16px/1.5 IBM Plex Mono;
+  --radii-sharp: 0px;
+  --radii-sm: 2px;
+  --radii-md: 4px;
+  --radii-lg: 6px;
+  --radii-xl: 8px;
+  --radii-circle: 50px;
+  --radii-pill: 1000px;
+  --radius-sharp: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-circle: 50px;
+  --radius-pill: 1000px;
+  --opacity-0: 0%;
+  --opacity-10: 10%;
+  --opacity-20: 20%;
+  --opacity-30: 30%;
+  --opacity-40: 40%;
+  --opacity-50: 50%;
+  --opacity-60: 60%;
+  --opacity-70: 70%;
+  --opacity-80: 80%;
+  --opacity-90: 90%;
+  --opacity-100: 100%;
+  --space-xxs: 2px;
+  --space-xs: 4px;
+  --space-xs-plus: 6px;
+  --space-sm: 8px;
+  --space-sm-plus: 10px;
+  --space-md-minus: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 40px;
+  --space-xxxl: 48px;
+  --transition-button: all 120ms cubic-bezier(0.4, 0, 0.2, 1);
+  --z-index-base: 0;
+  --z-index-navigation: 1100;
+  --z-index-dialogue: 1400;
+  --z-index-below: -1;
+  --z-index-above: 1;
+  --z-index-sticky: 1;
+  --z-index-fab: 2;
+  --z-index-nav-backdrop: 1098;
+  --z-index-drawer: 1099;
+  --z-index-nav-menu: 1101;
+  --z-index-modal-backdrop: 1399;
+  --z-index-modal: 1400;
+  --z-index-dropdown: 1401;
+  --z-index-popover: 1402;
+  --z-index-tooltip: 1403;
+  --box-shadow-shadow0: 0px 0px 0px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 0px 0px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow0-reversed: 0px 0px 0px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 0px 0px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow100: 0px 1px 4px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 1px 4px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow100-reversed: 0px -1px 4px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px -1px 4px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow200: 0px 2px 8px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 2px 8px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow200-reversed: 0px -2px 8px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px -2px 8px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow300: 0px 4px 16px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 4px 16px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow300-reversed: 0px -4px 16px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px -4px 16px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow400: 0px 12px 32px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 12px 32px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow400-reversed: 0px -12px 32px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px -12px 32px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow500: 0px 12px 40px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 12px 80px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow500-reversed: 0px -12px 40px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 1 -2px 80px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow-subtle: 0px 0px 0px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 10px 60px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow-subtle-reversed: 0px 0px 0px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px -10px 60px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow-subtle-alt: 0px 4px 12px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 0px 0px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow-subtle-alt-reversed: 0px -4px 12px rgba(0, 0, 0, 0.03),
+    0px 0px 0px rgba(0, 0, 0, 0.05), 0px 0px 0px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow-float: 0px 2px 12px rgba(0, 0, 0, 0.03),
+    0px 2px 12px rgba(0, 0, 0, 0.05), 0px 0px 0px rgba(0, 0, 0, 0.12);
+  --box-shadow-shadow-float-reversed: 0px -2px 12px rgba(0, 0, 0, 0.03),
+    0px -2px 12px rgba(0, 0, 0, 0.05), 0px 0px 0px rgba(0, 0, 0, 0.12);
+}
